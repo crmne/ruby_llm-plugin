@@ -1,7 +1,7 @@
 {
   "name": "rubyllm",
   "displayName": "RubyLLM",
-  "version": "2026.12.22",
+  "version": "2026.12.24",
   "description": "Build and maintain Ruby and Rails applications with RubyLLM: chats, agents, tools, MCP, structured output, evaluations, media, embeddings, and Rails integration.",
   "author": {
     "name": "Carmine Paolino",
